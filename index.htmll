@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGO Media Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Optional inline style so gallery looks good even without CSS -->
+    <style>
+        .gallery {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NGO Media Page</h1>
+    </header>
+
+    <main>
+        <!-- Introduction -->
+        <section class="section">
+            <h2>Introduction</h2>
+            <p>
+                Welcome to the Media page of our NGO. Here, you can find the latest press releases, media coverage, images, and videos showcasing the impact of our work.
+            </p>
+        </section>
+
+        <!-- Press Releases -->
+        <section class="section">
+            <h2>Press Releases</h2>
+            <ul>
+                <li>
+                    <strong>NGO Launches New Initiative to Support Underprivileged Children</strong><br>
+                    January 15, 2025 – Our NGO is excited to announce a new initiative aimed at providing education and resources to children from low-income families.
+                </li>
+                <li>
+                    <strong>NGO Partners with Local Communities for Clean Water Project</strong><br>
+                    December 12, 2024 – In partnership with local communities, our NGO has launched a clean water initiative in rural areas.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Media Coverage -->
+        <section class="section">
+            <h2>Media Coverage</h2>
+            <ul>
+                <li>
+                    <strong>Our NGO Featured in Global News Network</strong>
+                </li>
+                <li>
+                    <strong>TV Interview on Our Recent Environmental Initiative</strong>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Image Gallery -->
+        <section class="section">
+            <h2>Image Gallery</h2>
+            <div class="gallery">
+                <img
+                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80"
+                  alt="Children Education">
+
+                <img
+                  src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80"
+                  alt="Community Program">
+
+                <img
+                  src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=600&q=80"
+                  alt="Elderly Care">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Our NGO. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
